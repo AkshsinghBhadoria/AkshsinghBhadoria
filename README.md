@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Aksh Singh Bhadoria 👋
 
-<!--
-**AkshsinghBhadoria/AkshsinghBhadoria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student at GL Bajaj Institute of Management, Greater Noida  
+💻 Aspiring Full Stack Developer  
+🚀 Currently learning: HTML | CSS | JavaScript | React  
+🎯 Goal: MERN Stack Developer  
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- HTML, CSS, JavaScript
+- React.js (learning)
+- Java (DSA)
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+- 📍 Greater Noida, Uttar Pradesh
+- 💼 [LinkedIn](https://www.linkedin.com/in/aksh-singh-659586332/)
